@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="540" viewBox="0 0 380 540" role="img" aria-labelledby="title description">
 <title id="title">Activity snapshot</title>
-<desc id="description">jonathan-dotcom: 4,551 contributions, 118 active days in GitHub&#x27;s public contribution window, 2025-11-23 to 2026-11-22; 19 public repositories. Includes anonymous private activity only when publicly shared on GitHub.</desc>
+<desc id="description">jonathan-dotcom: 4,690 contributions, 119 active days in GitHub&#x27;s public contribution window, 2025-11-23 to 2026-11-23; 19 public repositories. Includes anonymous private activity only when publicly shared on GitHub.</desc>
 <rect x="1" y="1" width="378" height="538" rx="18" fill="#faf8f2" stroke="#dedfd4"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="22" y="36" font-size="21" fill="#34483a" font-weight="650" text-anchor="start">Activity snapshot</text>
 <text x="22" y="59" font-size="13" fill="#687866" font-weight="400" text-anchor="start">A year on GitHub</text>
-<text x="22.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">4,551</text>
+<text x="22.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">4,690</text>
 <text x="22.0" y="132" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Contributions</text>
-<text x="134.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">118</text>
+<text x="134.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">119</text>
 <text x="134.0" y="132" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Active days</text>
 <text x="246.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">19</text>
 <text x="246.0" y="132" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Public repos</text>
@@ -1664,10 +1664,10 @@
 <polygon points="301.80,402.01 294.23,399.90 294.23,410.50 301.80,412.61" fill="#66814e"/>
 <polygon points="301.80,396.20 309.37,398.31 301.80,402.01 294.23,399.90" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-22: 19 contributions</title>
-<polygon points="335.17,405.31 327.60,409.01 327.60,413.21 335.17,409.51" fill="#889475"/>
-<polygon points="327.60,409.01 320.03,406.90 320.03,411.10 327.60,413.21" fill="#a3b18b"/>
-<polygon points="327.60,403.20 335.17,405.31 327.60,409.01 320.03,406.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
+<g><title>2026-11-22: 127 contributions</title>
+<polygon points="335.17,398.91 327.60,402.61 327.60,413.21 335.17,409.51" fill="#566c42"/>
+<polygon points="327.60,402.61 320.03,400.50 320.03,411.10 327.60,413.21" fill="#66814e"/>
+<polygon points="327.60,396.80 335.17,398.91 327.60,402.61 320.03,400.50" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-08: 6 contributions</title>
 <polygon points="240.57,405.31 233.00,409.01 233.00,413.21 240.57,409.51" fill="#889475"/>
@@ -1723,6 +1723,11 @@
 <polygon points="231.97,409.51 224.40,413.21 224.40,417.41 231.97,413.71" fill="#889475"/>
 <polygon points="224.40,413.21 216.83,411.10 216.83,415.30 224.40,417.41" fill="#a3b18b"/>
 <polygon points="224.40,407.40 231.97,409.51 224.40,413.21 216.83,411.10" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
+</g>
+<g><title>2026-11-23: 31 contributions</title>
+<polygon points="326.57,409.51 319.00,413.21 319.00,417.41 326.57,413.71" fill="#889475"/>
+<polygon points="319.00,413.21 311.43,411.10 311.43,415.30 319.00,417.41" fill="#a3b18b"/>
+<polygon points="319.00,407.40 326.57,409.51 319.00,413.21 311.43,411.10" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-22: 0 contributions</title>
 <polygon points="257.77,413.31 250.20,417.01 250.20,418.01 257.77,414.31" fill="#969c8e"/>
@@ -1846,6 +1851,6 @@
 <rect x="105" y="468" width="11" height="11" rx="2" fill="#77965b"/>
 <rect x="120" y="468" width="11" height="11" rx="2" fill="#4b6c3f"/>
 <text x="140" y="478" font-size="12" fill="#687866" font-weight="400" text-anchor="start">More</text>
-<text x="22" y="505" font-size="12" fill="#687866" font-weight="400" text-anchor="start">2025-11-23 — 2026-11-22</text>
-<text x="22" y="527" font-size="11" fill="#687866" font-weight="400" text-anchor="start">Updated 2026-11-22 · public GitHub data</text>
+<text x="22" y="505" font-size="12" fill="#687866" font-weight="400" text-anchor="start">2025-11-23 — 2026-11-23</text>
+<text x="22" y="527" font-size="11" fill="#687866" font-weight="400" text-anchor="start">Updated 2026-11-23 · public GitHub data</text>
 </g></svg>
