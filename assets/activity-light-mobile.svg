@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="540" viewBox="0 0 380 540" role="img" aria-labelledby="title description">
 <title id="title">Activity snapshot</title>
-<desc id="description">jonathan-dotcom: 5,415 contributions, 125 active days in GitHub&#x27;s public contribution window, 2025-11-30 to 2026-11-29; 19 public repositories. Includes anonymous private activity only when publicly shared on GitHub.</desc>
+<desc id="description">jonathan-dotcom: 6,144 contributions, 126 active days in GitHub&#x27;s public contribution window, 2025-11-30 to 2026-11-30; 19 public repositories. Includes anonymous private activity only when publicly shared on GitHub.</desc>
 <rect x="1" y="1" width="378" height="538" rx="18" fill="#faf8f2" stroke="#dedfd4"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="22" y="36" font-size="21" fill="#34483a" font-weight="650" text-anchor="start">Activity snapshot</text>
 <text x="22" y="59" font-size="13" fill="#687866" font-weight="400" text-anchor="start">A year on GitHub</text>
-<text x="22.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">5,415</text>
+<text x="22.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">6,144</text>
 <text x="22.0" y="132" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Contributions</text>
-<text x="134.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">125</text>
+<text x="134.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">126</text>
 <text x="134.0" y="132" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Active days</text>
 <text x="246.0" y="111" font-size="32" fill="#34483a" font-weight="650" text-anchor="start">19</text>
 <text x="246.0" y="132" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Public repos</text>
@@ -1560,9 +1560,9 @@
 <polygon points="276.00,398.60 283.57,400.71 276.00,404.41 268.43,402.30" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-08: 105 contributions</title>
-<polygon points="309.37,394.91 301.80,398.61 301.80,406.01 309.37,402.31" fill="#6f8457"/>
-<polygon points="301.80,398.61 294.23,396.50 294.23,403.90 301.80,406.01" fill="#849d68"/>
-<polygon points="301.80,392.80 309.37,394.91 301.80,398.61 294.23,396.50" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="309.37,398.11 301.80,401.81 301.80,406.01 309.37,402.31" fill="#889475"/>
+<polygon points="301.80,401.81 294.23,399.70 294.23,403.90 301.80,406.01" fill="#a3b18b"/>
+<polygon points="301.80,396.00 309.37,398.11 301.80,401.81 294.23,399.70" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-09-24: 7 contributions</title>
 <polygon points="214.77,398.11 207.20,401.81 207.20,406.01 214.77,402.31" fill="#889475"/>
@@ -1625,9 +1625,9 @@
 <polygon points="198.60,400.20 206.17,402.31 198.60,406.01 191.03,403.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-09: 126 contributions</title>
-<polygon points="300.77,399.11 293.20,402.81 293.20,410.21 300.77,406.51" fill="#6f8457"/>
-<polygon points="293.20,402.81 285.63,400.70 285.63,408.10 293.20,410.21" fill="#849d68"/>
-<polygon points="293.20,397.00 300.77,399.11 293.20,402.81 285.63,400.70" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="300.77,402.31 293.20,406.01 293.20,410.21 300.77,406.51" fill="#889475"/>
+<polygon points="293.20,406.01 285.63,403.90 285.63,408.10 293.20,410.21" fill="#a3b18b"/>
+<polygon points="293.20,400.20 300.77,402.31 293.20,406.01 285.63,403.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-08: 6 contributions</title>
 <polygon points="231.97,402.91 224.40,406.61 224.40,410.81 231.97,407.11" fill="#889475"/>
@@ -1635,9 +1635,9 @@
 <polygon points="224.40,400.80 231.97,402.91 224.40,406.61 216.83,404.50" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-22: 127 contributions</title>
-<polygon points="326.57,399.71 319.00,403.41 319.00,410.81 326.57,407.11" fill="#6f8457"/>
-<polygon points="319.00,403.41 311.43,401.30 311.43,408.70 319.00,410.81" fill="#849d68"/>
-<polygon points="319.00,397.60 326.57,399.71 319.00,403.41 311.43,401.30" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="326.57,402.91 319.00,406.61 319.00,410.81 326.57,407.11" fill="#889475"/>
+<polygon points="319.00,406.61 311.43,404.50 311.43,408.70 319.00,410.81" fill="#a3b18b"/>
+<polygon points="319.00,400.80 326.57,402.91 319.00,406.61 311.43,404.50" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-21: 0 contributions</title>
 <polygon points="257.77,406.71 250.20,410.41 250.20,411.41 257.77,407.71" fill="#969c8e"/>
@@ -1664,10 +1664,10 @@
 <polygon points="301.80,408.41 294.23,406.30 294.23,410.50 301.80,412.61" fill="#a3b18b"/>
 <polygon points="301.80,402.60 309.37,404.71 301.80,408.41 294.23,406.30" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-29: 36 contributions</title>
-<polygon points="335.17,405.31 327.60,409.01 327.60,413.21 335.17,409.51" fill="#889475"/>
-<polygon points="327.60,409.01 320.03,406.90 320.03,411.10 327.60,413.21" fill="#a3b18b"/>
-<polygon points="327.60,403.20 335.17,405.31 327.60,409.01 320.03,406.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
+<g><title>2026-11-29: 684 contributions</title>
+<polygon points="335.17,395.71 327.60,399.41 327.60,413.21 335.17,409.51" fill="#364e2d"/>
+<polygon points="327.60,399.41 320.03,397.30 320.03,411.10 327.60,413.21" fill="#405d36"/>
+<polygon points="327.60,393.60 335.17,395.71 327.60,399.41 320.03,397.30" fill="#4b6c3f" stroke="#3c5632" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-15: 8 contributions</title>
 <polygon points="240.57,405.31 233.00,409.01 233.00,413.21 240.57,409.51" fill="#889475"/>
@@ -1695,9 +1695,9 @@
 <polygon points="215.80,405.00 223.37,407.11 215.80,410.81 208.23,408.70" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-23: 79 contributions</title>
-<polygon points="317.97,403.91 310.40,407.61 310.40,415.01 317.97,411.31" fill="#6f8457"/>
-<polygon points="310.40,407.61 302.83,405.50 302.83,412.90 310.40,415.01" fill="#849d68"/>
-<polygon points="310.40,401.80 317.97,403.91 310.40,407.61 302.83,405.50" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="317.97,407.11 310.40,410.81 310.40,415.01 317.97,411.31" fill="#889475"/>
+<polygon points="310.40,410.81 302.83,408.70 302.83,412.90 310.40,415.01" fill="#a3b18b"/>
+<polygon points="310.40,405.00 317.97,407.11 310.40,410.81 302.83,408.70" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-22: 0 contributions</title>
 <polygon points="249.17,410.91 241.60,414.61 241.60,415.61 249.17,411.91" fill="#969c8e"/>
@@ -1705,9 +1705,9 @@
 <polygon points="241.60,408.80 249.17,410.91 241.60,414.61 234.03,412.50" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-04: 164 contributions</title>
-<polygon points="274.97,401.91 267.40,405.61 267.40,416.21 274.97,412.51" fill="#566c42"/>
-<polygon points="267.40,405.61 259.83,403.50 259.83,414.10 267.40,416.21" fill="#66814e"/>
-<polygon points="267.40,399.80 274.97,401.91 267.40,405.61 259.83,403.50" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.97,408.31 267.40,412.01 267.40,416.21 274.97,412.51" fill="#889475"/>
+<polygon points="267.40,412.01 259.83,409.90 259.83,414.10 267.40,416.21" fill="#a3b18b"/>
+<polygon points="267.40,406.20 274.97,408.31 267.40,412.01 259.83,409.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-03: 17 contributions</title>
 <polygon points="206.17,408.91 198.60,412.61 198.60,416.81 206.17,413.11" fill="#889475"/>
@@ -1724,15 +1724,20 @@
 <polygon points="224.40,413.21 216.83,411.10 216.83,415.30 224.40,417.41" fill="#a3b18b"/>
 <polygon points="224.40,407.40 231.97,409.51 224.40,413.21 216.83,411.10" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
+<g><title>2026-11-30: 64 contributions</title>
+<polygon points="326.57,409.51 319.00,413.21 319.00,417.41 326.57,413.71" fill="#889475"/>
+<polygon points="319.00,413.21 311.43,411.10 311.43,415.30 319.00,417.41" fill="#a3b18b"/>
+<polygon points="319.00,407.40 326.57,409.51 319.00,413.21 311.43,411.10" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
+</g>
 <g><title>2026-10-29: 185 contributions</title>
-<polygon points="257.77,403.71 250.20,407.41 250.20,418.01 257.77,414.31" fill="#566c42"/>
-<polygon points="250.20,407.41 242.63,405.30 242.63,415.90 250.20,418.01" fill="#66814e"/>
-<polygon points="250.20,401.60 257.77,403.71 250.20,407.41 242.63,405.30" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="257.77,406.91 250.20,410.61 250.20,418.01 257.77,414.31" fill="#6f8457"/>
+<polygon points="250.20,410.61 242.63,408.50 242.63,415.90 250.20,418.01" fill="#849d68"/>
+<polygon points="250.20,404.80 257.77,406.91 250.20,410.61 242.63,408.50" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-11: 86 contributions</title>
-<polygon points="283.57,407.51 276.00,411.21 276.00,418.61 283.57,414.91" fill="#6f8457"/>
-<polygon points="276.00,411.21 268.43,409.10 268.43,416.50 276.00,418.61" fill="#849d68"/>
-<polygon points="276.00,405.40 283.57,407.51 276.00,411.21 268.43,409.10" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="283.57,410.71 276.00,414.41 276.00,418.61 283.57,414.91" fill="#889475"/>
+<polygon points="276.00,414.41 268.43,412.30 268.43,416.50 276.00,418.61" fill="#a3b18b"/>
+<polygon points="276.00,408.60 283.57,410.71 276.00,414.41 268.43,412.30" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-10: 5 contributions</title>
 <polygon points="214.77,411.31 207.20,415.01 207.20,419.21 214.77,415.51" fill="#889475"/>
@@ -1750,9 +1755,9 @@
 <polygon points="233.00,413.00 240.57,415.11 233.00,418.81 225.43,416.70" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-05: 97 contributions</title>
-<polygon points="266.37,409.31 258.80,413.01 258.80,420.41 266.37,416.71" fill="#6f8457"/>
-<polygon points="258.80,413.01 251.23,410.90 251.23,418.30 258.80,420.41" fill="#849d68"/>
-<polygon points="258.80,407.20 266.37,409.31 258.80,413.01 251.23,410.90" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="266.37,412.51 258.80,416.21 258.80,420.41 266.37,416.71" fill="#889475"/>
+<polygon points="258.80,416.21 251.23,414.10 251.23,418.30 258.80,420.41" fill="#a3b18b"/>
+<polygon points="258.80,410.40 266.37,412.51 258.80,416.21 251.23,414.10" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-18: 2 contributions</title>
 <polygon points="292.17,413.11 284.60,416.81 284.60,421.01 292.17,417.31" fill="#889475"/>
@@ -1765,14 +1770,14 @@
 <polygon points="215.80,414.80 223.37,416.91 215.80,420.61 208.23,418.50" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-30: 237 contributions</title>
-<polygon points="249.17,404.71 241.60,408.41 241.60,422.21 249.17,418.51" fill="#364e2d"/>
-<polygon points="241.60,408.41 234.03,406.30 234.03,420.10 241.60,422.21" fill="#405d36"/>
-<polygon points="241.60,402.60 249.17,404.71 241.60,408.41 234.03,406.30" fill="#4b6c3f" stroke="#3c5632" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="249.17,411.11 241.60,414.81 241.60,422.21 249.17,418.51" fill="#6f8457"/>
+<polygon points="241.60,414.81 234.03,412.70 234.03,420.10 241.60,422.21" fill="#849d68"/>
+<polygon points="241.60,409.00 249.17,411.11 241.60,414.81 234.03,412.70" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-12: 191 contributions</title>
-<polygon points="274.97,408.51 267.40,412.21 267.40,422.81 274.97,419.11" fill="#566c42"/>
-<polygon points="267.40,412.21 259.83,410.10 259.83,420.70 267.40,422.81" fill="#66814e"/>
-<polygon points="267.40,406.40 274.97,408.51 267.40,412.21 259.83,410.10" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.97,411.71 267.40,415.41 267.40,422.81 274.97,419.11" fill="#6f8457"/>
+<polygon points="267.40,415.41 259.83,413.30 259.83,420.70 267.40,422.81" fill="#849d68"/>
+<polygon points="267.40,409.60 274.97,411.71 267.40,415.41 259.83,413.30" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-25: 9 contributions</title>
 <polygon points="300.77,415.51 293.20,419.21 293.20,423.41 300.77,419.71" fill="#889475"/>
@@ -1785,24 +1790,24 @@
 <polygon points="224.40,417.20 231.97,419.31 224.40,423.01 216.83,420.90" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-06: 109 contributions</title>
-<polygon points="257.77,413.51 250.20,417.21 250.20,424.61 257.77,420.91" fill="#6f8457"/>
-<polygon points="250.20,417.21 242.63,415.10 242.63,422.50 250.20,424.61" fill="#849d68"/>
-<polygon points="250.20,411.40 257.77,413.51 250.20,417.21 242.63,415.10" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="257.77,416.71 250.20,420.41 250.20,424.61 257.77,420.91" fill="#889475"/>
+<polygon points="250.20,420.41 242.63,418.30 242.63,422.50 250.20,424.61" fill="#a3b18b"/>
+<polygon points="250.20,414.60 257.77,416.71 250.20,420.41 242.63,418.30" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-19: 102 contributions</title>
-<polygon points="283.57,414.11 276.00,417.81 276.00,425.21 283.57,421.51" fill="#6f8457"/>
-<polygon points="276.00,417.81 268.43,415.70 268.43,423.10 276.00,425.21" fill="#849d68"/>
-<polygon points="276.00,412.00 283.57,414.11 276.00,417.81 268.43,415.70" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="283.57,417.31 276.00,421.01 276.00,425.21 283.57,421.51" fill="#889475"/>
+<polygon points="276.00,421.01 268.43,418.90 268.43,423.10 276.00,425.21" fill="#a3b18b"/>
+<polygon points="276.00,415.20 283.57,417.31 276.00,421.01 268.43,418.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-31: 125 contributions</title>
-<polygon points="240.57,415.31 233.00,419.01 233.00,426.41 240.57,422.71" fill="#6f8457"/>
-<polygon points="233.00,419.01 225.43,416.90 225.43,424.30 233.00,426.41" fill="#849d68"/>
-<polygon points="233.00,413.20 240.57,415.31 233.00,419.01 225.43,416.90" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="240.57,418.51 233.00,422.21 233.00,426.41 240.57,422.71" fill="#889475"/>
+<polygon points="233.00,422.21 225.43,420.10 225.43,424.30 233.00,426.41" fill="#a3b18b"/>
+<polygon points="233.00,416.40 240.57,418.51 233.00,422.21 225.43,420.10" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-13: 202 contributions</title>
-<polygon points="266.37,412.71 258.80,416.41 258.80,427.01 266.37,423.31" fill="#566c42"/>
-<polygon points="258.80,416.41 251.23,414.30 251.23,424.90 258.80,427.01" fill="#66814e"/>
-<polygon points="258.80,410.60 266.37,412.71 258.80,416.41 251.23,414.30" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="266.37,415.91 258.80,419.61 258.80,427.01 266.37,423.31" fill="#6f8457"/>
+<polygon points="258.80,419.61 251.23,417.50 251.23,424.90 258.80,427.01" fill="#849d68"/>
+<polygon points="258.80,413.80 266.37,415.91 258.80,419.61 251.23,417.50" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-26: 26 contributions</title>
 <polygon points="292.17,419.71 284.60,423.41 284.60,427.61 292.17,423.91" fill="#889475"/>
@@ -1815,29 +1820,29 @@
 <polygon points="241.60,418.80 249.17,420.91 241.60,424.61 234.03,422.50" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-20: 203 contributions</title>
-<polygon points="274.97,415.11 267.40,418.81 267.40,429.41 274.97,425.71" fill="#566c42"/>
-<polygon points="267.40,418.81 259.83,416.70 259.83,427.30 267.40,429.41" fill="#66814e"/>
-<polygon points="267.40,413.00 274.97,415.11 267.40,418.81 259.83,416.70" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.97,418.31 267.40,422.01 267.40,429.41 274.97,425.71" fill="#6f8457"/>
+<polygon points="267.40,422.01 259.83,419.90 259.83,427.30 267.40,429.41" fill="#849d68"/>
+<polygon points="267.40,416.20 274.97,418.31 267.40,422.01 259.83,419.90" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-14: 80 contributions</title>
-<polygon points="257.77,420.11 250.20,423.81 250.20,431.21 257.77,427.51" fill="#6f8457"/>
-<polygon points="250.20,423.81 242.63,421.70 242.63,429.10 250.20,431.21" fill="#849d68"/>
-<polygon points="250.20,418.00 257.77,420.11 250.20,423.81 242.63,421.70" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="257.77,423.31 250.20,427.01 250.20,431.21 257.77,427.51" fill="#889475"/>
+<polygon points="250.20,427.01 242.63,424.90 242.63,429.10 250.20,431.21" fill="#a3b18b"/>
+<polygon points="250.20,421.20 257.77,423.31 250.20,427.01 242.63,424.90" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-27: 293 contributions</title>
-<polygon points="283.57,414.31 276.00,418.01 276.00,431.81 283.57,428.11" fill="#364e2d"/>
-<polygon points="276.00,418.01 268.43,415.90 268.43,429.70 276.00,431.81" fill="#405d36"/>
-<polygon points="276.00,412.20 283.57,414.31 276.00,418.01 268.43,415.90" fill="#4b6c3f" stroke="#3c5632" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="283.57,420.71 276.00,424.41 276.00,431.81 283.57,428.11" fill="#6f8457"/>
+<polygon points="276.00,424.41 268.43,422.30 268.43,429.70 276.00,431.81" fill="#849d68"/>
+<polygon points="276.00,418.60 283.57,420.71 276.00,424.41 268.43,422.30" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-21: 178 contributions</title>
-<polygon points="266.37,419.31 258.80,423.01 258.80,433.61 266.37,429.91" fill="#566c42"/>
-<polygon points="258.80,423.01 251.23,420.90 251.23,431.50 258.80,433.61" fill="#66814e"/>
-<polygon points="258.80,417.20 266.37,419.31 258.80,423.01 251.23,420.90" fill="#77965b" stroke="#5f7849" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="266.37,422.51 258.80,426.21 258.80,433.61 266.37,429.91" fill="#6f8457"/>
+<polygon points="258.80,426.21 251.23,424.10 251.23,431.50 258.80,433.61" fill="#849d68"/>
+<polygon points="258.80,420.40 266.37,422.51 258.80,426.21 251.23,424.10" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-28: 290 contributions</title>
-<polygon points="274.97,418.51 267.40,422.21 267.40,436.01 274.97,432.31" fill="#364e2d"/>
-<polygon points="267.40,422.21 259.83,420.10 259.83,433.90 267.40,436.01" fill="#405d36"/>
-<polygon points="267.40,416.40 274.97,418.51 267.40,422.21 259.83,420.10" fill="#4b6c3f" stroke="#3c5632" stroke-width="0.6" stroke-linejoin="round"/>
+<g><title>2026-11-28: 307 contributions</title>
+<polygon points="274.97,424.91 267.40,428.61 267.40,436.01 274.97,432.31" fill="#6f8457"/>
+<polygon points="267.40,428.61 259.83,426.50 259.83,433.90 267.40,436.01" fill="#849d68"/>
+<polygon points="267.40,422.80 274.97,424.91 267.40,428.61 259.83,426.50" fill="#9ab779" stroke="#7b9261" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
 <text x="22" y="478" font-size="12" fill="#687866" font-weight="400" text-anchor="start">Less</text>
 <rect x="60" y="468" width="11" height="11" rx="2" fill="#d1d8c5"/>
@@ -1846,6 +1851,6 @@
 <rect x="105" y="468" width="11" height="11" rx="2" fill="#77965b"/>
 <rect x="120" y="468" width="11" height="11" rx="2" fill="#4b6c3f"/>
 <text x="140" y="478" font-size="12" fill="#687866" font-weight="400" text-anchor="start">More</text>
-<text x="22" y="505" font-size="12" fill="#687866" font-weight="400" text-anchor="start">2025-11-30 — 2026-11-29</text>
-<text x="22" y="527" font-size="11" fill="#687866" font-weight="400" text-anchor="start">Updated 2026-11-29 · public GitHub data</text>
+<text x="22" y="505" font-size="12" fill="#687866" font-weight="400" text-anchor="start">2025-11-30 — 2026-11-30</text>
+<text x="22" y="527" font-size="11" fill="#687866" font-weight="400" text-anchor="start">Updated 2026-11-30 · public GitHub data</text>
 </g></svg>
