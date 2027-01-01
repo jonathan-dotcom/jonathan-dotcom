@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="540" viewBox="0 0 380 540" role="img" aria-labelledby="title description">
 <title id="title">Activity snapshot</title>
-<desc id="description">jonathan-dotcom: 8,320 contributions, 155 active days in GitHub&#x27;s public contribution window, 2025-12-28 to 2026-12-31; 19 public repositories. Includes anonymous private activity only when publicly shared on GitHub.</desc>
+<desc id="description">jonathan-dotcom: 8,320 contributions, 155 active days in GitHub&#x27;s public contribution window, 2025-12-28 to 2027-01-01; 19 public repositories. Includes anonymous private activity only when publicly shared on GitHub.</desc>
 <rect x="1" y="1" width="378" height="538" rx="18" fill="#faf8f2" stroke="#dedfd4"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="22" y="36" font-size="21" fill="#34483a" font-weight="650" text-anchor="start">Activity snapshot</text>
@@ -923,7 +923,7 @@
 <polygon points="271.70,289.01 264.13,286.90 264.13,287.90 271.70,290.01" fill="#b4baa9"/>
 <polygon points="271.70,283.20 279.27,285.31 271.70,289.01 264.13,286.90" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
-<text x="22" y="320" font-size="13" fill="#687866" font-weight="400" text-anchor="start">Jun 2026 — Dec 2026</text>
+<text x="22" y="320" font-size="13" fill="#687866" font-weight="400" text-anchor="start">Jun 2026 — Jan 2027</text>
 <g><title>2026-06-28: 0 contributions</title>
 <polygon points="111.57,346.11 104.00,349.81 104.00,350.81 111.57,347.11" fill="#969c8e"/>
 <polygon points="104.00,349.81 96.43,347.70 96.43,348.70 104.00,350.81" fill="#b4baa9"/>
@@ -1854,6 +1854,11 @@
 <polygon points="258.80,429.41 251.23,427.30 251.23,431.50 258.80,433.61" fill="#a3b18b"/>
 <polygon points="258.80,423.60 266.37,425.71 258.80,429.41 251.23,427.30" fill="#bdcea2" stroke="#97a582" stroke-width="0.6" stroke-linejoin="round"/>
 </g>
+<g><title>2027-01-01: 0 contributions</title>
+<polygon points="292.17,429.51 284.60,433.21 284.60,434.21 292.17,430.51" fill="#969c8e"/>
+<polygon points="284.60,433.21 277.03,431.10 277.03,432.10 284.60,434.21" fill="#b4baa9"/>
+<polygon points="284.60,427.40 292.17,429.51 284.60,433.21 277.03,431.10" fill="#d1d8c5" stroke="#859473" stroke-width="0.6" stroke-linejoin="round"/>
+</g>
 <g><title>2026-12-26: 7 contributions</title>
 <polygon points="274.97,428.11 267.40,431.81 267.40,436.01 274.97,432.31" fill="#889475"/>
 <polygon points="267.40,431.81 259.83,429.70 259.83,433.90 267.40,436.01" fill="#a3b18b"/>
@@ -1866,6 +1871,6 @@
 <rect x="105" y="468" width="11" height="11" rx="2" fill="#77965b"/>
 <rect x="120" y="468" width="11" height="11" rx="2" fill="#4b6c3f"/>
 <text x="140" y="478" font-size="12" fill="#687866" font-weight="400" text-anchor="start">More</text>
-<text x="22" y="505" font-size="12" fill="#687866" font-weight="400" text-anchor="start">2025-12-28 — 2026-12-31</text>
-<text x="22" y="527" font-size="11" fill="#687866" font-weight="400" text-anchor="start">Updated 2026-12-31 · public GitHub data</text>
+<text x="22" y="505" font-size="12" fill="#687866" font-weight="400" text-anchor="start">2025-12-28 — 2027-01-01</text>
+<text x="22" y="527" font-size="11" fill="#687866" font-weight="400" text-anchor="start">Updated 2027-01-01 · public GitHub data</text>
 </g></svg>
